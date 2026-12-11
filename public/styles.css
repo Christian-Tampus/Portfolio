@@ -1,0 +1,209 @@
+/*
+==================================================
+Last Updated: 12/11/2026
+Version: [1]
+==================================================
+*/
+
+/*
+==================================================
+General Page Structure
+==================================================
+*/
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: monospace, Arial, sans-serif;
+}
+
+/*
+==================================================
+RGB Background Animation
+==================================================
+*/
+@keyframes rgbTransition {
+    0%   {
+        background-color: rgb(255, 0, 0);
+    }
+    16%  {
+        background-color: rgb(255, 255, 0);
+    }
+    33%  {
+        background-color: rgb(0, 255, 0);
+    }
+    50%  {
+        background-color: rgb(0, 255, 255);
+    }
+    66%  {
+        background-color: rgb(0, 0, 255);
+    }
+    83%  {
+        background-color: rgb(255, 0, 255);
+    }
+    100% {
+        background-color: rgb(255, 0, 0);
+    }
+}
+
+/*
+==================================================
+Project Tile RGB Animation
+==================================================
+*/
+@keyframes projectRGBTransition {
+    0%   {
+        background-position: 0% 50%;
+    }
+    50%  {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/*
+==================================================
+Header
+==================================================
+*/
+header {
+    padding: 20px;
+    text-align: center;
+    background-color: #222222;
+    color: white;
+    border-bottom: 3px solid white;
+}
+
+/*
+==================================================
+Main Content
+==================================================
+*/
+main {
+    flex: 1;
+    padding: 20px;
+    animation: rgbTransition 15s linear infinite;
+}
+/*
+==================================================
+Projects Container
+==================================================
+*/
+#projectsContainerMainDiv {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/*
+==================================================
+Individual Projects
+==================================================
+*/
+.projectDiv {
+    text-align: center;
+    padding: 10px;
+    border: 3px solid white;
+    border-radius: 10px;
+    background: linear-gradient(
+        45deg,
+        red,
+        orange,
+        yellow,
+        green,
+        cyan,
+        blue,
+        magenta,
+        red
+    );
+    background-size: 400% 400%;
+    animation: projectRGBTransition 10s linear infinite;
+}
+
+.projectName {
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: white;
+    font-size: 25px;
+    background-color: #222222;
+    border-radius: 10px;
+    border: 3px solid white;
+    padding: 10px;
+}
+
+.projectDiv img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    cursor: pointer;
+    border: 3px solid white;
+    border-radius: 10px;
+    background-color: #222222;
+}
+
+/*
+==================================================
+Footer
+==================================================
+*/
+footer {
+    padding: 20px;
+    text-align: center;
+    background-color: #222222;
+    color: white;
+    border-top: 3px solid white;
+}
+
+footer h3 {
+    margin: 5px 0;
+}
+
+/*
+==================================================
+Footer Link Buttons
+==================================================
+*/
+footer a {
+    display: inline-block;
+    background-color: #007BFF;
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    border: 2px solid white;
+    transition: background-color 0.2s ease;
+}
+
+footer a:visited {
+    color: white;
+}
+
+footer a:hover {
+    background-color: #0056B3;
+    color: white;
+}
+
+footer a:active {
+    color: white;
+}
+
+/*
+==================================================
+Mobile Display
+==================================================
+*/
+@media (max-width: 720px) {
+    #projectsContainerMainDiv {
+        grid-template-columns: 1fr;
+    }
+}
