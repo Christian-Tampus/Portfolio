@@ -5,3 +5,4 @@
 #### Project 2: Custom Programming Language (Link: https://custom-programming-language-project.onrender.com/)
 #### Project 3: Discard Clone (Link: https://discard-app-frontend-0e89f7f8e4c0.herokuapp.com/)
 #### Project 4: [IN DEVELOPMENT]
+#### REMEMBER TO ADD CS CAPSTONE PROJECT IF YOU CAN & ALSO POSSIBLY ROBLOX GAME DEVELOPMENT!
